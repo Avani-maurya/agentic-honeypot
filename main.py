@@ -9,7 +9,14 @@ import re
 security = HTTPBearer()
 API_KEY = os.getenv("API_KEY", "demo-secret-key")
 
-app = FastAPI()
+app = FastAPI(
+    title="Agentic Honeypot API",
+    version="1.0.0",
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json"
+)
+
 
 # ---- Data Models ----
 
